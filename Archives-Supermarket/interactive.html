@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive shopping — Archives Supermarket</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <div class="topline">A neighborhood market · Open every day, 8am–9pm</div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html"><span class="mark">A</span><span>Archives<small>SUPERMARKET</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="produce.html">Produce</a><a href="pantry.html">Pantry</a><a href="bakery.html">Bakery</a><a href="homegoods.html">Home &amp; more</a></nav>
+    <a class="header-link current" href="interactive.html">Interactive shopping <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="shop-main">
+    <p class="eyebrow">OPTIONAL EXTRAS / INTERACTIVE MODE</p>
+    <h1>A few things<br><em>for your basket.</em></h1>
+    <p class="shop-intro">This little demo adds search, department filters, and a basket. Turn off JavaScript and the product list below still works as a regular catalogue.</p>
+    <noscript><p class="no-script-note">Interactive controls are off. Browse the full list below, or use the department links in the menu.</p></noscript>
+    <div class="shop-controls" hidden>
+      <label class="search-label" for="product-search">Find something<input id="product-search" type="search" placeholder="Try “loaf” or “lemon”"></label>
+      <label class="filter-label" for="department-filter">Department<select id="department-filter"><option value="all">Everything</option><option value="Produce">Produce</option><option value="Pantry">Pantry</option><option value="Bakery">Bakery</option><option value="Home &amp; more">Home &amp; more</option></select></label>
+      <p class="basket-count" aria-live="polite">Basket: <span id="basket-count">0</span> items</p>
+    </div>
+    <div class="shop-grid" id="product-list">
+      <article class="shop-item" data-name="Vine tomatoes" data-department="Produce"><div class="item-art art-tomato">●</div><span class="item-tag">PRODUCE</span><h2>Vine tomatoes</h2><p>Sweet, ripe, ready for a little salt.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Bright lemons" data-department="Produce"><div class="item-art art-citrus">◉</div><span class="item-tag">PRODUCE</span><h2>Bright lemons</h2><p>A squeeze makes almost anything better.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Olive oil" data-department="Pantry"><div class="item-art art-oil">◒</div><span class="item-tag">PANTRY</span><h2>Olive oil</h2><p>For the pan, the salad, and the last bit of bread.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Butter beans" data-department="Pantry"><div class="item-art art-beans">●</div><span class="item-tag">PANTRY</span><h2>Butter beans</h2><p>Turn a tin into supper with greens and lemon.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Country loaf" data-department="Bakery"><div class="item-art art-loaf">⌁</div><span class="item-tag">BAKERY</span><h2>Country loaf</h2><p>Crackly crust, soft middle, made for sharing.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Morning croissant" data-department="Bakery"><div class="item-art art-croissant">◔</div><span class="item-tag">BAKERY</span><h2>Morning croissant</h2><p>Flaky layers and a very good start to the day.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Striped tea towel" data-department="Home &amp; more"><div class="item-art art-cloth">▤</div><span class="item-tag">HOME &amp; MORE</span><h2>Striped tea towel</h2><p>Dries dishes. Covers rising dough. Looks nice doing both.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+      <article class="shop-item" data-name="Olive oil soap" data-department="Home &amp; more"><div class="item-art art-soap">✳</div><span class="item-tag">HOME &amp; MORE</span><h2>Olive oil soap</h2><p>A simple bar for hands that do a lot.</p><button class="add-button" type="button" hidden>Add to basket</button></article>
+    </div>
+    <p class="empty-message" id="empty-message" hidden>No matches this time. Try another search.</p>
+  </main>
+  <footer class="site-footer"><a class="wordmark footer-brand" href="index.html"><span class="mark">A</span><span>Archives<small>SUPERMARKET</small></span></a><p>Good food, familiar faces.<br>Here for the everyday.</p><div><span class="footer-label">COME BY</span><br>14 Market Lane<br>Mon–Sun, 8am–9pm</div><div><span class="footer-label">SAY HELLO</span><br><a href="mailto:hello@archivesmarket.example">hello@archivesmarket.example</a></div><span class="copyright">© Archives Market 2025</span></footer>
+</body>
+</html>

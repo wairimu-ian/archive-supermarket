@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <script src="auth.js" defer></script>
+  <title>Sign up | ArchivesMart</title>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ArchivesMart</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Log in</a>
+        <a href="account.html">Account</a>
+      </nav>
+      <a href="login.html" class="btn btn-small">Log in</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section auth-section">
+      <div class="container">
+        <div class="auth-card">
+          <h1>Create an account</h1>
+          <p class="auth-intro">Join ArchivesMart for member prices and rewards.</p>
+          <form class="auth-form" data-demo-form data-form-kind="signup">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+
+            <label for="confirm-password">Confirm password</label>
+            <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" required>
+
+            <button class="btn" type="button" data-demo-submit>Create account</button>
+            <p class="auth-status" data-form-status aria-live="polite"></p>
+          </form>
+          <p class="auth-note">This is a front-end demo. Account creation is not connected, and your details are not sent or saved.</p>
+          <p class="auth-links">Already have an account? <a href="login.html">Log in</a> · <a href="account.html">Account page</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© ArchivesMart</footer>
+</body>
+</html>
