@@ -23,6 +23,10 @@
     .logo { font-size: 26px; font-weight: 800; color: var(--green); }
     .nav nav a { margin: 0 12px; font-weight: 500; }
     .nav nav a:hover { color: var(--green); }
+    .mini-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 28px; padding: 8px 15px;
+                border-top: 1px solid #eee; background: #fff; }
+    .mini-nav a { color: var(--green-dark); font-size: 14px; font-weight: 600; }
+    .mini-nav a:hover, .mini-nav a:focus-visible { color: var(--green); text-decoration: underline; }
 
     /* Buttons */
     .btn { display: inline-block; background: var(--green); color: #fff; border: none; padding: 10px 20px;
@@ -35,7 +39,7 @@
     .hero h1 { font-size: 42px; margin-bottom: 10px; }
     .hero p { font-size: 18px; opacity: 0.9; }
     .search { margin: 30px auto 0; max-width: 550px; display: flex; background: #fff; border-radius: 10px; overflow: hidden; }
-    .search input { flex: 1; padding: 15px; border: none; font-size: 16px; outline: none; }
+    .search input { flex: 1; min-width: 0; padding: 15px; border: none; font-size: 16px; outline: none; }
     .search button { background: var(--yellow); border: none; padding: 0 25px; font-weight: 700; cursor: pointer; }
 
     /* Sections */
@@ -67,7 +71,8 @@
     .dept:hover { border-color: var(--green); transform: translateY(-4px); }
 
     /* Offers */
-    .offer { background: #fff; border: 2px solid var(--yellow); border-radius: 12px; padding: 25px; position: relative; }
+    .offer { min-width: 0; background: #fff; border: 2px solid var(--yellow); border-radius: 12px; padding: 25px; position: relative; }
+    .offer a { overflow-wrap: anywhere; }
     .offer .tag { position: absolute; top: -12px; right: 15px; background: #e63946; color: #fff;
                   padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 14px; }
     .offer h3 { margin-bottom: 8px; }
@@ -122,6 +127,8 @@
     @media (max-width: 500px) {
       .grid-6 { grid-template-columns: repeat(2, 1fr); }
       .grid-4 { grid-template-columns: 1fr; }
+      .mini-nav { gap: 6px 20px; }
+      .search button { padding: 0 16px; }
     }
 
     /* Account pages */

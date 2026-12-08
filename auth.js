@@ -21,8 +21,11 @@ document.querySelectorAll("[data-demo-form]").forEach((form) => {
         confirmPassword.setCustomValidity("");
         return;
       }
+
+      status.textContent = "The sign-up form is valid, but account creation is not connected yet. No account was created or details saved.";
+      return;
     }
 
-    // status.textContent = "This demo is not connected to an authentication service. Your details were not sent or saved.";
+    status.textContent = "Login is not connected to an authentication service yet.";
   });
 });
