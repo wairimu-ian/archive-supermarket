@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,7 +16,6 @@
         <a href="login.html">Log in</a>
         <a href="signup.html">Sign up</a>
       </nav>
-      <a href="signup.html" class="btn btn-small">Create account</a>
     </div>
   </header>
 
@@ -24,13 +24,42 @@
       <div class="container">
         <div class="auth-card account-card">
           <h1>Your account</h1>
-          <p class="auth-intro">You are not signed in.</p>
-          <p>Log in or create an ArchivesMart account to view your profile, membership rewards, and account details.</p>
-          <div class="account-actions">
-            <a href="login.html" class="btn">Log in</a>
-            <a href="signup.html" class="btn">Create account</a>
+
+          <p class="auth-intro" id="account-status">
+            Checking your account...
+          </p>
+
+          <div id="user-details" hidden>
+            <p>Welcome to ArchivesMart!</p>
+
+            <p><strong>Full name:</strong>
+              <span id="user-name"></span>
+            </p>
+
+            <p><strong>Email:</strong>
+              <span id="user-email"></span>
+            </p>
+
+            <div class="account-actions">
+              <button class="btn" id="logout-button" type="button">
+                Log out
+              </button>
+              <a href="shop.html" class="btn">Continue shopping</a>
+            </div>
           </div>
-          <!-- <p class="auth-note">This is a front-end demo. No account data is connected or stored yet.</p> -->
+
+          <div id="guest-details" hidden>
+            <p>
+              Log in or create an ArchivesMart account to view
+              your profile and membership rewards.
+            </p>
+
+            <div class="account-actions">
+              <a href="login.html" class="btn">Log in</a>
+              <a href="signup.html" class="btn">Create account</a>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -38,9 +67,61 @@
 
   <footer class="footer">
     <div class="container">
-      <p><a href="index.html">ArchivesMart</a> · <a href="index.html#about">About</a> · <a href="index.html#services">Services</a> · <a href="index.html#contact">Contact</a></p>
-      <p><a href="tel:+254796084176">+254 796 084176</a> · <a href="tel:+254743909655">+254 743 909655</a> · <a href="mailto:archivessupermarket@example.com">archivessupermarket@example.com</a></p>
+      <p>
+        <a href="index.html">ArchivesMart</a> ·
+        <a href="index.html#about">About</a> ·
+        <a href="index.html#services">Services</a> ·
+        <a href="index.html#contact">Contact</a>
+      </p>
+      <p>
+        <a href="tel:+254796084176">+254 796 084176</a> ·
+        <a href="tel:+254743909655">+254 743 909655</a> ·
+        <a href="mailto:archivessupermarket@example.com">
+          archivessupermarket@example.com
+        </a>
+      </p>
     </div>
   </footer>
+
+  <script type="module">
+    import { auth } from "./firebase.js";
+
+    import {
+      onAuthStateChanged,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
+
+    const status = document.getElementById("account-status");
+    const userDetails = document.getElementById("user-details");
+    const guestDetails = document.getElementById("guest-details");
+    const logoutButton = document.getElementById("logout-button");
+
+    onAuthStateChanged(auth, (user) => {
+      if (user) {
+        status.textContent = "You are signed in.";
+        document.getElementById("user-name").textContent =
+          user.displayName || "ArchivesMart Member";
+        document.getElementById("user-email").textContent =
+          user.email || "";
+
+        userDetails.hidden = false;
+        guestDetails.hidden = true;
+      } else {
+        status.textContent = "You are not signed in.";
+        userDetails.hidden = true;
+        guestDetails.hidden = false;
+      }
+    });
+
+    logoutButton.addEventListener("click", async () => {
+      try {
+        await signOut(auth);
+        window.location.replace("login.html");
+      } catch (error) {
+        console.error(error);
+        status.textContent = "Unable to log out. Please try again.";
+      }
+    });
+  </script>
 </body>
 </html>

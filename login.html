@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="index.css">
-  <script src="auth.js" defer></script>
+  <script type="module" src="auth.js"></script>
   <title>Log in | ArchivesMart</title>
 </head>
 <body>
@@ -33,7 +33,7 @@
             <label for="password">Password</label>
             <input id="password" name="password" type="password" autocomplete="current-password" required>
 
-            <button class="btn" type="button" data-demo-submit>Log in</button>
+            <button class="btn" type="submit" data-demo-submit>Log in</button>
             <p class="auth-status" data-form-status aria-live="polite"></p>
           </form>
           <!-- <p class="auth-note">This is a front-end demo. Sign-in is not connected, and your details are not sent or saved.</p> -->

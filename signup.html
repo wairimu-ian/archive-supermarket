@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="index.css">
-  <script src="auth.js" defer></script>
+  <script type="module" src="auth.js"></script>
   <title>Sign up | ArchivesMart</title>
 </head>
+
 <body>
   <header class="header">
     <div class="container nav">
@@ -37,13 +39,15 @@
             <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
 
             <label for="confirm-password">Confirm password</label>
-            <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" required>
+            <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password"
+              minlength="8" required>
 
-            <button class="btn" type="button" data-demo-submit>Create account</button>
+            <button class="btn" type="submit" data-demo-submit>Create account</button>
             <p class="auth-status" data-form-status aria-live="polite"></p>
           </form>
-          <p class="auth-note">This is a front-end demo. Account creation is not connected, and your details are not sent or saved.</p>
-          <p class="auth-links">Already have an account? <a href="login.html">Log in</a> · <a href="account.html">Account page</a></p>
+          
+          <p class="auth-links">Already have an account? <a href="login.html">Log in</a> · <a
+              href="account.html">Account page</a></p>
         </div>
       </div>
     </section>
@@ -51,9 +55,12 @@
 
   <footer class="footer">
     <div class="container">
-      <p><a href="index.html">ArchivesMart</a> · <a href="index.html#about">About</a> · <a href="index.html#services">Services</a> · <a href="index.html#contact">Contact</a></p>
-      <p><a href="tel:+254796084176">+254 796 084176</a> · <a href="tel:+254743909655">+254 743 909655</a> · <a href="mailto:archivessupermarket@example.com">archivessupermarket@example.com</a></p>
+      <p><a href="index.html">ArchivesMart</a> · <a href="index.html#about">About</a> · <a
+          href="index.html#services">Services</a> · <a href="index.html#contact">Contact</a></p>
+      <p><a href="tel:+254796084176">+254 796 084176</a> · <a href="tel:+254743909655">+254 743 909655</a> · <a
+          href="mailto:archivessupermarket@example.com">archivessupermarket@example.com</a></p>
     </div>
   </footer>
 </body>
+
 </html>
