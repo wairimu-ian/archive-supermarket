@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+  <title>Archives Supermarket</title>
+</head>
+
+<body>
+
+  <!-- Header - CHANGE: nav links now go to department sections -->
+  <header class="header">
+    <div class="container nav">
+      <a href="shop.html" class="logo">ArchivesMart</a>
+      <nav class="shop-nav">
+        <a href="#featured-products">Products</a>
+        <a href="#offers">Offers</a>
+        <a href="#membership">Membership</a>
+        <details class="category-menu">
+          <summary>Departments</summary>
+          <div class="category-dropdown">
+            <a href="Departments/food.html">Food</a>
+            <a href="Departments/bakery.html">Bakery</a>
+            <a href="Departments/grocery.html">Groceries</a>
+            <a href="Departments/clothes.html">Clothes</a>
+            <a href="Departments/electronics.html">Electronics</a>
+          </div>
+        </details>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html">Home</a>
+        <a href="account.html" class="btn btn-small" id="accountLink" hidden>My Account</a>
+        <button class="btn btn-small" id="logoutBtn" hidden>Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero - SAME AS YOURS -->
+  <section class="hero">
+    <div class="container">
+      <h1>Everything you need, delivered to your door</h1>
+      <p>Food • Bakery • Groceries • Liquor • Clothes • Electronics</p>
+      <form class="search">
+        <input type="text" placeholder="Search for products...">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Departments - CHANGE: emoji replaced with real images, links to sections -->
+  <section id="departments" class="section">
+    <div class="container">
+      <h2>Shop by Department</h2>
+      <div class="grid grid-6">
+        <a href="Departments/food.html" class="dept"><img src="images/food.jpg" alt="Food">Food</a>
+        <a href="Departments/bakery.html" class="dept"><img src="images/bakery.jpg" alt="Bakery">Bakery</a>
+        <a href="Departments/grocery.html" class="dept"><img src="images/grocerys.jpg" alt="Groceries">Groceries</a>
+        <a href="Departments/liquior.html" class="dept"><img src="images/liquor.jpg" alt="Liquor">Liquor
+          <small>18+</small></a>
+        <a href="Departments/clothes.html" class="dept"><img src="images/clothes.jpg" alt="Clothes">Clothes</a>
+        <a href="Departments/electronics.html" class="dept"><img src="images/electronics.jpg"
+            alt="Electronics">Electronics</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers - SAME AS YOURS -->
+  <section id="offers" class="section section-alt">
+    <div class="container">
+      <h2>This Week's Offers</h2>
+      <div class="grid grid-3">
+        <div class="offer">
+          <span class="tag">-10%</span>
+          <h3>Bakery Week</h3>
+          <p>10% off all bread, cakes and pastries.</p>
+          <small>Ends 31 December</small>
+        </div>
+        <div class="offer">
+          <span class="tag">FREE</span>
+          <h3>Free Delivery</h3>
+          <p>Free delivery in Karatina on orders above KSh 3,000.</p>
+          <small>Every day</small>
+        </div>
+        <div class="offer">
+          <span class="tag">-5%</span>
+          <h3>Gold Members</h3>
+          <p>Use code <strong>GOLD5</strong> for an extra 5% off.</p>
+          <small>Members only</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured-products" class="section section-alt">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <div class="grid grid-4">
+        <div class="product">
+          <img src="Departments/images/Electronics/electric kettle.jpg" alt="Electric Kettle">
+          <p class="cat">Electronics</p>
+          <h3>Electric Kettle 1.7L</h3>
+          <p class="price">KSh 2,500</p>
+          <p class="member">Members: KSh 2,300</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/t-shirt.jpg" alt="T-Shirt">
+          <p class="cat">Clothes</p>
+          <h3>Everyday Cotton T-Shirt</h3>
+          <p class="price">KSh 850</p>
+          <p class="member">Members: KSh 800</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/blender.jpg" alt="Blender">
+          <p class="cat">Electronics</p>
+          <h3>Blender 1.5L</h3>
+          <p class="price">KSh 3,500</p>
+          <p class="member">Members: KSh 3,200</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/denim jeans.jPG" alt="Jeans">
+          <p class="cat">Clothes</p>
+          <h3>Classic Denim Jeans</h3>
+          <p class="price">KSh 1,800</p>
+          <p class="member">Members: KSh 1,700</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/GLD.jpg" alt="TV">
+          <p class="cat">Electronics</p>
+          <h3>32-Inch LED Television</h3>
+          <p class="price">KSh 18,000</p>
+          <p class="member">Members: KSh 17,000</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/hoodie.jpg" alt="Hoodie">
+          <p class="cat">Clothes</p>
+          <h3>Casual Hoodie</h3>
+          <p class="price">KSh 2,200</p>
+          <p class="member">Members: KSh 2,000</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/fastChager.webp" alt="100W USB-C fast wall charger">
+          <p class="cat">Electronics</p>
+          <h3>100W USB-C Fast Wall Charger</h3>
+          <p class="price">KSh 8,600</p>
+          <p class="member">Members: KSh 8,000</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/belt.jpg" alt="Black men's belt">
+          <p class="cat">Clothes</p>
+          <h3>Men's Black Belt</h3>
+          <p class="price">KSh 650</p>
+          <p class="member">Members: KSh 600</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/washing machine.jpg" alt="Washer-dryer combo">
+          <p class="cat">Electronics</p>
+          <h3>Washer-Dryer Combo, 10kg/7kg</h3>
+          <p class="price">KSh 95,000</p>
+          <p class="member">Members: KSh 92,000</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/jacket.jpg" alt="Men's black jacket">
+          <p class="cat">Clothes</p>
+          <h3>Men's Lightweight Black Jacket</h3>
+          <p class="price">KSh 3,500</p>
+          <p class="member">Members: KSh 3,300</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/Samsung s24.jpg" alt="Samsung Galaxy S24 Ultra">
+          <p class="cat">Electronics</p>
+          <h3>Samsung Galaxy S24 Ultra, 256GB</h3>
+          <p class="price">KSh 100,000</p>
+          <p class="member">Members: KSh 98,000</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/Machislet.jpg" alt="Women's pink yoga outfit">
+          <p class="cat">Clothes</p>
+          <h3>Women's Yoga Top and Leggings Set</h3>
+          <p class="price">KSh 2,400</p>
+          <p class="member">Members: KSh 2,250</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/microwave.jpg" alt="28-litre digital microwave oven">
+          <p class="cat">Electronics</p>
+          <h3>Digital Microwave Oven, 28L</h3>
+          <p class="price">KSh 13,300</p>
+          <p class="member">Members: KSh 12,900</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/Electronics/hp.jpg" alt="HP EliteBook 830 G6 laptop">
+          <p class="cat">Electronics</p>
+          <h3>HP EliteBook 830 G6, Core i5, 8GB RAM, 256GB SSD</h3>
+          <p class="price">KSh 35,000</p>
+          <p class="member">Members: KSh 33,500</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/bakery/donuts.jpg" alt="Glazed doughnuts">
+          <p class="cat">Bakery</p>
+          <h3>Glazed Doughnuts, 4 pieces</h3>
+          <p class="price">KSh 240</p>
+          <p class="member">Members: KSh 220</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/bakery/bread.jpg" alt="Fresh sliced bread">
+          <p class="cat">Bakery</p>
+          <h3>Fresh White Bread, 400g</h3>
+          <p class="price">KSh 70</p>
+          <p class="member">Members: KSh 65</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/food/chapati.jfif" alt="Fresh chapatis">
+          <p class="cat">Prepared Food</p>
+          <h3>Soft Chapati, 2 pieces</h3>
+          <p class="price">KSh 100</p>
+          <p class="member">Members: KSh 90</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/food/mukimo.jfif" alt="Traditional mukimo">
+          <p class="cat">Prepared Food</p>
+          <h3>Traditional Mukimo, 500g</h3>
+          <p class="price">KSh 250</p>
+          <p class="member">Members: KSh 230</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/groceries/rice.jpg" alt="Pishori rice">
+          <p class="cat">Groceries</p>
+          <h3>Pishori Rice, 2kg</h3>
+          <p class="price">KSh 420</p>
+          <p class="member">Members: KSh 399</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/groceries/cooking oil.jpg" alt="Vegetable cooking oil">
+          <p class="cat">Groceries</p>
+          <h3>Vegetable Cooking Oil, 1L</h3>
+          <p class="price">KSh 330</p>
+          <p class="member">Members: KSh 310</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/liquiors/Smirnoff.jpg" alt="Smirnoff vodka">
+          <p class="cat">Liquor • 18+</p>
+          <h3>Smirnoff Vodka, 750ml</h3>
+          <p class="price">KSh 1,500</p>
+          <p class="member">Members: KSh 1,400</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/liquiors/Baileys.jpg" alt="Baileys Irish Cream liqueur">
+          <p class="cat">Liqueur • 18+</p>
+          <h3>Baileys Irish Cream, 750ml</h3>
+          <p class="price">KSh 3,200</p>
+          <p class="member">Members: KSh 3,050</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/men sneakers.jpg" alt="Men's casual sneakers">
+          <p class="cat">Footwear</p>
+          <h3>Men's Casual Sneakers</h3>
+          <p class="price">KSh 3,000</p>
+          <p class="member">Members: KSh 2,800</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="Departments/images/clothes/women sneakers.jpg" alt="Women's breathable sneakers">
+          <p class="cat">Footwear</p>
+          <h3>Women's Lightweight Sneakers</h3>
+          <p class="price">KSh 2,800</p>
+          <p class="member">Members: KSh 2,600</p>
+          <button class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership - SAME AS YOURS -->
+  <section id="membership" class="section">
+    <div class="container">
+      <h2>Membership Rewards</h2>
+      <p class="center">Earn 1 point for every KSh 100 you spend. 1 point = KSh 1 off your next purchase.</p>
+      <div class="grid grid-3">
+        <div class="tier">
+          <h3>Standard</h3>
+          <p class="tier-price">Free</p>
+          <ul>
+            <li>Member-only prices</li>
+            <li>Earn loyalty points</li>
+            <li>Birthday offers</li>
+          </ul>
+        </div>
+        <div class="tier tier-silver">
+          <h3>Silver</h3>
+          <p class="tier-price">Spend KSh 20,000/yr</p>
+          <ul>
+            <li>Everything in Standard</li>
+            <li>2% off every order</li>
+            <li>Early access to offers</li>
+          </ul>
+        </div>
+        <div class="tier tier-gold">
+          <h3>Gold</h3>
+          <p class="tier-price">Spend KSh 50,000/yr</p>
+          <ul>
+            <li>Everything in Silver</li>
+            <li>5% off every order</li>
+            <li>Free delivery always</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+
+  
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>ArchivesMart</strong> · Your local supermarket</p>
+      <p>
+        <a href="#about">About</a> ·
+        <a href="#services">Services</a> ·
+        <a href="#contact">Contact</a> ·
+        <a href="#departments">Departments</a>
+      </p>
+      <p>
+        <a href="tel:+254796084176">+254 796 084176</a> ·
+        <a href="tel:+254743909655">+254 743 909655</a> ·
+        <a href="mailto:archivessupermarket@example.com">archivessupermarket@example.com</a>
+      </p>
+    </div>
+  </footer>
+  <script type="module" src="auth.js"></script>
+</body>
+
+</html>

@@ -57,55 +57,101 @@ img {
     background: #fff;
     position: sticky;
     top: 0;
-    z-index: 100;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 18px rgba(20, 50, 30, 0.07);
 }
 
 .nav {
+    min-height: 76px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 16px 0;
-    gap: 20px;
+    padding: 12px 0;
+    gap: 18px;
 }
 
 .logo {
-    font-size: 27px;
+    flex: 0 0 auto;
+    font-size: 26px;
     font-weight: 800;
-    color: var(--green);
-    letter-spacing: -0.7px;
+    color: var(--green-dark);
+    letter-spacing: -0.8px;
+    white-space: nowrap;
+}
+
+.nav nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 auto;
+    gap: 6px;
+    min-width: 0;
 }
 
 .nav nav a {
-    margin: 0 12px;
-    font-weight: 600;
-    font-size: 14px;
-    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 8px;
+    color: #34443a;
+    font-size: 13px;
+    font-weight: 650;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
-.nav nav a:hover {
-    color: var(--green);
+.nav nav a:hover,
+.nav nav a:focus-visible {
+    color: var(--green-dark);
+    background: var(--green-light);
 }
 
 .nav-actions {
     display: flex;
     align-items: center;
-    gap: 10px;
+    justify-content: flex-end;
+    flex: 0 0 auto;
+    gap: 9px;
+}
+
+.nav-actions .btn {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    border-radius: 9px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.nav-actions .btn:first-child {
+    color: var(--green-dark);
+    background: var(--green-light);
+}
+
+.nav-actions .btn:first-child:hover {
+    color: #fff;
+    background: var(--green-dark);
 }
 
 .mini-nav {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 8px 28px;
-    padding: 10px 15px;
-    border-top: 1px solid #eee;
-    background: #fff;
+    gap: 8px 30px;
+    padding: 8px 15px;
+    min-height: 40px;
+    border-top: 1px solid #edf1ed;
+    background: #fbfdfb;
 }
 
 .mini-nav a {
-    color: var(--green-dark);
-    font-size: 14px;
+    color: #526458;
+    font-size: 12px;
     font-weight: 600;
 }
 
@@ -528,79 +574,123 @@ img {
    ========================================= */
 
 .auth-section {
-    min-height: calc(100vh - 74px);
-    background: var(--light);
+    min-height: calc(100svh - 74px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(14px, 3vh, 28px) 0;
+    background:
+        radial-gradient(circle at top left, rgba(30, 123, 60, 0.08), transparent 36%),
+        var(--light);
+}
+
+.auth-section > .container {
+    width: 100%;
 }
 
 .auth-card {
-    max-width: 460px;
+    width: 100%;
+    max-width: 430px;
     margin: 0 auto;
-    padding: 32px;
-    background: #fff;
+    padding: 24px 28px;
+    border: 1px solid #e9eee9;
     border-radius: 16px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(20, 50, 30, 0.09);
 }
 
 .auth-card h1 {
-    margin-bottom: 8px;
+    margin-bottom: 5px;
+    color: var(--green-dark);
     text-align: center;
-    font-size: 30px;
+    font-size: 27px;
+    line-height: 1.25;
 }
 
 .auth-intro {
-    margin-bottom: 24px;
+    margin-bottom: 14px;
     text-align: center;
-    color: var(--gray);
-}
-
-.auth-card label {
-    display: block;
-    margin: 14px 0 5px;
-    font-size: 14px;
-    font-weight: 600;
-}
-
-.auth-card input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 15px;
-}
-
-.auth-card .btn {
-    width: 100%;
-    margin-top: 20px;
-}
-
-.auth-note {
-    margin-top: 18px;
-    padding: 12px;
-    border-radius: 8px;
-    background: var(--light);
     color: var(--gray);
     font-size: 13px;
 }
 
-.auth-status {
-    min-height: 24px;
-    margin-top: 12px;
-    color: var(--green-dark);
+.auth-card label {
+    display: block;
+    margin: 9px 0 4px;
+    color: #34443a;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.auth-card input {
+    display: block;
+    width: 100%;
+    min-height: 41px;
+    padding: 9px 11px;
+    border: 1px solid #d8e0d9;
+    border-radius: 8px;
+    background: #fff;
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card input:focus {
+    border-color: var(--green);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(30, 123, 60, 0.12);
+}
+
+.auth-card .btn {
+    width: 100%;
+    min-height: 43px;
+    margin-top: 15px;
+    border-radius: 9px;
     font-size: 14px;
 }
 
-.auth-links {
-    margin-top: 20px;
+.auth-card .btn:disabled {
+    cursor: wait;
+    opacity: 0.65;
+    transform: none;
+}
+
+.auth-note {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--light);
+    color: var(--gray);
+    font-size: 12px;
+}
+
+.auth-status {
+    min-height: 18px;
+    margin-top: 8px;
+    color: var(--green-dark);
+    font-size: 13px;
     text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.auth-links {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 13px;
 }
 
 .auth-links a {
     color: var(--green);
-    font-weight: 600;
+    font-weight: 700;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
 }
 
 .account-card {
-    max-width: 700px;
+    max-width: 620px;
 }
 
 .account-actions {
@@ -608,7 +698,7 @@ img {
     justify-content: center;
     gap: 12px;
     flex-wrap: wrap;
-    margin-top: 24px;
+    margin-top: 18px;
 }
 
 .account-actions .btn {
@@ -631,6 +721,28 @@ input:focus-visible {
    RESPONSIVE DESIGN
    ========================================= */
 
+@media (max-width: 1050px) {
+    .nav {
+        flex-wrap: wrap;
+        gap: 8px 14px;
+    }
+
+    .nav nav {
+        order: 3;
+        flex: 1 0 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 3px 0 7px;
+        scrollbar-width: thin;
+        scrollbar-color: #b9cdbd transparent;
+    }
+
+    .nav nav a {
+        flex: 0 0 auto;
+    }
+}
+
 @media (max-width: 900px) {
     .grid-6 {
         grid-template-columns: repeat(3, 1fr);
@@ -642,10 +754,6 @@ input:focus-visible {
 
     .grid-3 {
         grid-template-columns: repeat(2, 1fr);
-    }
-
-    .nav nav {
-        display: none;
     }
 
     .hero h1 {
@@ -706,27 +814,71 @@ input:focus-visible {
     }
 
     .mini-nav {
-        gap: 6px 16px;
+        gap: 7px 18px;
+        padding: 8px 10px;
     }
 
     .search button {
         padding: 0 16px;
     }
 
-    .auth-card {
-        padding: 24px 18px;
-    }
-
     .nav {
-        flex-wrap: wrap;
+        width: 92%;
+        min-height: auto;
+        padding: 10px 0 7px;
+        gap: 7px 10px;
     }
 
     .logo {
-        font-size: 22px;
+        font-size: 21px;
+    }
+
+    .nav-actions {
+        gap: 6px;
     }
 
     .nav-actions .btn {
+        min-height: 36px;
         padding: 7px 10px;
+        font-size: 12px;
+    }
+
+    .nav nav {
+        gap: 3px;
+        padding: 2px 0 6px;
+    }
+
+    .nav nav a {
+        min-height: 34px;
+        padding: 6px 9px;
+        font-size: 12px;
+    }
+
+    .auth-section {
+        min-height: calc(100svh - 65px);
+        padding: 14px 0;
+    }
+
+    .auth-card {
+        max-width: 100%;
+        padding: 21px 17px;
+        border-radius: 13px;
+    }
+
+    .auth-card h1 {
+        font-size: 24px;
+    }
+
+    .auth-intro {
+        margin-bottom: 11px;
+    }
+
+    .auth-card label {
+        margin-top: 8px;
+    }
+
+    .auth-card input {
+        min-height: 40px;
     }
 }
 
@@ -737,3 +889,68 @@ input:focus-visible {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================================
+   SHORT SCREEN AUTHENTICATION LAYOUT
+   ========================================= */
+
+@media (max-height: 680px) {
+    .auth-section {
+        align-items: flex-start;
+        min-height: 0;
+        padding: 12px 0 20px;
+    }
+
+    .auth-card {
+        padding-top: 17px;
+        padding-bottom: 17px;
+    }
+
+    .auth-card h1 {
+        font-size: 23px;
+    }
+
+    .auth-intro {
+        margin-bottom: 8px;
+    }
+
+    .auth-card label {
+        margin-top: 6px;
+    }
+
+    .auth-card input {
+        min-height: 37px;
+        padding-top: 7px;
+        padding-bottom: 7px;
+    }
+
+    .auth-card .btn {
+        min-height: 39px;
+        margin-top: 11px;
+    }
+
+    .auth-links {
+        margin-top: 8px;
+    }
+}
+
+/* Respect the hidden attribute on navigation buttons */
+[hidden] {
+  display: none !important;
+}
+
+/* ArchivesMart shop navigation */
+.shop-nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.shop-nav a,.nav-actions a{color:inherit;text-decoration:none;font-weight:600}
+.category-menu{position:relative;cursor:pointer}
+.category-menu summary{list-style:none;font-weight:600}
+.category-menu summary::-webkit-details-marker{display:none}
+.category-dropdown{position:absolute;top:28px;left:0;min-width:170px;background:#fff;padding:10px;border-radius:8px;box-shadow:0 5px 20px #0002;z-index:20}
+.category-dropdown a{display:block;padding:10px;color:#245b38}
+.category-dropdown a:hover{background:#edf7ef}
+.nav-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+[hidden]{display:none!important}
+
+/* Green department back link */
+.department-back{display:inline-flex;align-items:center;gap:8px;margin:18px;padding:11px 17px;background:#168447;color:#fff!important;border-radius:7px;text-decoration:none;font-weight:700}
+.department-back:hover{background:#0d6536}
